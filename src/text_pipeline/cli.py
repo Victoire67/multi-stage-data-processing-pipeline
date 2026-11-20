@@ -27,6 +27,8 @@ from text_pipeline.exceptions import StorageError
 from text_pipeline.logging_config import configure_logging
 from text_pipeline.pipeline import build_pipeline
 from text_pipeline.repository import (
+import utils.transport
+import utils.session
     InMemorySentimentRepository,
     PostgresSentimentRepository,
     SentimentRepository,
